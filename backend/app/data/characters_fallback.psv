@@ -1,0 +1,132 @@
+Harry Potter|Harry Potter|fantasy|Wizarding World|black,shorthair,messyhair,lightskin,teen,male,glasses,scar,wizard,hero
+Hermione Granger|Harry Potter|fantasy|Wizarding World|brown,longhair,curlyhair,lightskin,teen,female,wizard,hero,student
+Ron Weasley|Harry Potter|fantasy|Wizarding World|red,shorthair,messyhair,fair,teen,male,wizard,sidekick
+Albus Dumbledore|Harry Potter|fantasy|Wizarding World|silver,longhair,straighthair,fair,elder,male,wizard,mentor,glasses
+Voldemort|Harry Potter|fantasy|Wizarding World|bald,bald,fair,adult,male,villain,wizard
+Neville Longbottom|Harry Potter|fantasy|Wizarding World|brown,shorthair,lightskin,teen,male,wizard,hero
+Luna Lovegood|Harry Potter|fantasy|Wizarding World|blonde,longhair,wavyhair,fair,teen,female,wizard
+Draco Malfoy|Harry Potter|fantasy|Wizarding World|blonde,shorthair,slickedback,fair,teen,male,villain
+Frodo Baggins|The Lord of the Rings|fantasy|Middle-earth|brown,shorthair,curlyhair,fair,adult,male,hero,knight
+Samwise Gamgee|The Lord of the Rings|fantasy|Middle-earth|brown,shorthair,lightskin,adult,male,hero,sidekick
+Gandalf|The Lord of the Rings|fantasy|Middle-earth|white,longhair,straighthair,fair,elder,male,wizard,hero
+Legolas|The Lord of the Rings|fantasy|Middle-earth|blonde,longhair,straighthair,fair,adult,male,hero,knight
+Gimli|The Lord of the Rings|fantasy|Middle-earth|red,shorthair,braids,tan,adult,male,hero,knight
+Aragorn|The Lord of the Rings|fantasy|Middle-earth|darkbrown,longhair,straighthair,tan,adult,male,hero,knight
+Gollum|The Lord of the Rings|fantasy|Middle-earth|black,bald,olive,elder,male,monster
+Jon Snow|Game of Thrones|fantasy|Westeros|black,longhair,wavyhair,fair,young,male,hero,knight
+Daenerys Targaryen|Game of Thrones|fantasy|Westeros|silver,longhair,straighthair,fair,young,female,dragon,queen
+Tyrion Lannister|Game of Thrones|fantasy|Westeros|blonde,shorthair,fair,adult,male,antihero
+Cersei Lannister|Game of Thrones|fantasy|Westeros|blonde,longhair,wavyhair,fair,adult,female,villain,queen
+Arya Stark|Game of Thrones|fantasy|Westeros|brown,shorthair,lightskin,child,female,hero,assassin
+Bran Stark|Game of Thrones|fantasy|Westeros|brown,shorthair,lightskin,child,male,hero
+Luke Skywalker|Star Wars|scifi|Star Wars|blonde,shorthair,messyhair,fair,young,male,hero,space
+Leia Organa|Star Wars|scifi|Star Wars|brown,longhair,bun,lightskin,young,female,hero,princess
+Han Solo|Star Wars|scifi|Star Wars|brown,shorthair,lightskin,adult,male,hero,pirate
+Darth Vader|Star Wars|scifi|Star Wars|black,bald,darkskin,adult,male,villain,helmet
+Yoda|Star Wars|scifi|Star Wars|white,longhair,straighthair,green,elder,male,wizard,mentor
+Obi-Wan Kenobi|Star Wars|scifi|Star Wars|brown,shorthair,buzzcut,fair,adult,male,wizard,hero
+Chewbacca|Star Wars|scifi|Star Wars|brown,longhair,curlyhair,brownskin,adult,male,animal,hero
+R2-D2|Star Wars|scifi|Star Wars|silver,bald,lightskin,adult,nb,robot,hero
+C-3PO|Star Wars|scifi|Star Wars|blonde,bald,fair,adult,male,robot,sidekick
+Tony Stark|Marvel|movie|Marvel Cinematic Universe|darkbrown,shorthair,lightskin,adult,male,hero,scientist
+Steve Rogers|Marvel|movie|Marvel Cinematic Universe|blonde,shorthair,slickedback,fair,adult,male,hero,knight
+Thor|Marvel|movie|Marvel Cinematic Universe|blonde,longhair,wavyhair,fair,adult,male,god,hero
+Bruce Banner|Marvel|movie|Marvel Cinematic Universe|darkbrown,shorthair,lightskin,adult,male,hero,scientist
+Natasha Romanoff|Marvel|movie|Marvel Cinematic Universe|red,longhair,straighthair,fair,adult,female,spy,hero
+Peter Parker|Marvel|movie|Marvel Cinematic Universe|brown,shorthair,messyhair,lightskin,teen,male,hero,student
+Black Panther|Marvel|movie|Marvel Cinematic Universe|black,shorthair,buzzcut,darkskin,adult,male,hero,king
+Doctor Strange|Marvel|movie|Marvel Cinematic Universe|black,shorthair,slickedback,lightskin,adult,male,wizard,hero
+Thanos|Marvel|movie|Marvel Cinematic Universe|purple,bald,darkskin,adult,male,villain,god
+Loki|Marvel|movie|Marvel Cinematic Universe|black,longhair,straighthair,fair,adult,male,villain,god
+Batman|DC|movie|DC Comics|black,shorthair,slickedback,lightskin,adult,male,hero,detective
+Superman|DC|movie|DC Comics|black,shorthair,slickedback,lightskin,adult,male,hero
+Wonder Woman|DC|movie|DC Comics|black,longhair,wavyhair,lightskin,adult,female,hero,knight
+The Joker|DC|movie|DC Comics|green,longhair,straighthair,fair,adult,male,villain
+Harley Quinn|DC|movie|DC Comics|pink,longhair,braids,fair,adult,female,villain
+The Flash|DC|movie|DC Comics|red,shorthair,lightskin,adult,male,hero,athlete
+Aquaman|DC|movie|DC Comics|blonde,longhair,wavyhair,tan,adult,male,hero,king
+Naruto Uzumaki|Naruto|anime|Naruto|blonde,shorthair,spikyhair,lightskin,teen,male,ninja,hero
+Sasuke Uchiha|Naruto|anime|Naruto|black,longhair,straighthair,lightskin,teen,male,ninja,antihero
+Sakura Haruno|Naruto|anime|Naruto|pink,shorthair,lightskin,teen,female,ninja,hero
+Kakashi Hatake|Naruto|anime|Naruto|silver,shorthair,messyhair,lightskin,adult,male,ninja,mentor,mask
+Gaara|Naruto|anime|Naruto|red,shorthair,lightskin,teen,male,ninja,villain
+Goku|Dragon Ball|anime|Dragon Ball|black,shorthair,spikyhair,lightskin,adult,male,hero,athlete
+Vegeta|Dragon Ball|anime|Dragon Ball|black,shorthair,spikyhair,lightskin,adult,male,antihero,athlete
+Gohan|Dragon Ball|anime|Dragon Ball|black,shorthair,lightskin,child,male,hero,student
+Monkey D. Luffy|One Piece|anime|One Piece|black,shorthair,straighthair,tan,young,male,pirate,hero
+Roronoa Zoro|One Piece|anime|One Piece|green,shorthair,lightskin,adult,male,pirate,knight
+Nami|One Piece|anime|One Piece|orange,longhair,straighthair,lightskin,young,female,pirate
+Sanji|One Piece|anime|One Piece|blonde,shorthair,lightskin,young,male,pirate,chef
+Tony Tony Chopper|One Piece|anime|One Piece|brown,shorthair,lightskin,child,nb,animal,doctor
+Light Yagami|Death Note|anime|Death Note|brown,shorthair,lightskin,teen,male,antihero,student
+L|Death Note|anime|Death Note|black,shorthair,messyhair,fair,teen,male,detective
+Misa Amane|Death Note|anime|Death Note|blonde,longhair,tan,teen,female,antihero
+Edward Elric|Fullmetal Alchemist|anime|Fullmetal Alchemist|blonde,longhair,ponytail,fair,teen,male,wizard,hero
+Alphonse Elric|Fullmetal Alchemist|anime|Fullmetal Alchemist|blonde,shorthair,fair,child,male,hero,robot
+Spike Spiegel|Cowboy Bebop|anime|Cowboy Bebop|brown,shorthair,messyhair,lightskin,adult,male,cowboy,antihero
+Faye Valentine|Cowboy Bebop|anime|Cowboy Bebop|purple,longhair,straighthair,tan,adult,female,thief
+Ash Ketchum|Pokemon|anime|Pokemon|black,shorthair,spikyhair,lightskin,child,male,hero
+Pikachu|Pokemon|anime|Pokemon|orange,shorthair,spikyhair,fair,child,nb,animal,mascot
+Micky Mouse|Disney|disney|Disney|black,bald,fair,adult,male,mascot,hero
+Donald Duck|Disney|disney|Disney|white,bald,fair,adult,male,mascot
+Elsa|Disney|disney|Disney|white,longhair,braids,fair,young,female,witch,princess
+Anna|Disney|disney|Disney|red,longhair,braids,fair,young,female,princess
+Mulan|Disney|disney|Disney|black,longhair,straighthair,tan,young,female,hero,knight
+Simba|Disney|disney|Disney|brown,shorthair,messyhair,tan,adult,male,animal,king
+Ariel|Disney|disney|Disney|red,longhair,wavyhair,fair,young,female,princess
+Woody|Disney|disney|Disney|brown,shorthair,lightskin,adult,male,cowboy,hero
+Buzz Lightyear|Disney|disney|Disney|purple,bald,lightskin,adult,male,astronaut,hero
+Shrek|DreamWorks|dreamworks|DreamWorks|green,bald,green,adult,male,monster,hero
+Donkey|DreamWorks|dreamworks|DreamWorks|brown,bald,brownskin,adult,male,animal,sidekick
+Po Ping|DreamWorks|dreamworks|Kung Fu Panda|black,shorthair,tan,adult,male,hero,athlete
+Hiccup|DreamWorks|dreamworks|How to Train Your Dragon|brown,shorthair,messyhair,fair,teen,male,hero,dragon
+Toothless|DreamWorks|dreamworks|How to Train Your Dragon|black,bald,darkskin,child,nb,dragon,hero
+Finn Mertens|Adventure Time|cartoon|Cartoon Network|blonde,shorthair,lightskin,child,male,hero
+Jake the Dog|Adventure Time|cartoon|Cartoon Network|orange,bald,orange,adult,male,animal,hero
+Marceline|Adventure Time|cartoon|Cartoon Network|black,longhair,straighthair,fair,adult,female,vampire,musician
+Aang|Avatar: The Last Airbender|cartoon|Nickelodeon|black,shorthair,buzzcut,lightskin,child,male,wizard,hero
+Katara|Avatar: The Last Airbender|cartoon|Nickelodeon|brown,longhair,straighthair,lightskin,child,female,wizard,hero
+Sokka|Avatar: The Last Airbender|cartoon|Nickelodeon|brown,shorthair,lightskin,teen,male,hero,sidekick
+Zuko|Avatar: The Last Airbender|cartoon|Nickelodeon|red,longhair,straighthair,lightskin,teen,male,antihero,prince
+SpongeBob SquarePants|SpongeBob|nickelodeon|Nickelodeon|yellow,bald,yellow,adult,male,mascot
+Patrick Star|SpongeBob|nickelodeon|Nickelodeon|pink,bald,pink,adult,male,mascot,sidekick
+Sherlock Holmes|Sherlock Holmes|mystery|Classic Literature|darkbrown,shorthair,slickedback,fair,adult,male,detective
+Dr. Watson|Sherlock Holmes|mystery|Classic Literature|brown,shorthair,lightskin,adult,male,detective,doctor
+Hercule Poirot|Agatha Christie|mystery|Classic Literature|silver,shorthair,buzzcut,fair,elder,male,detective
+Miss Marple|Agatha Christie|mystery|Classic Literature|white,longhair,bun,fair,elder,female,detective
+James Bond|James Bond|movie|James Bond|black,shorthair,slickedback,lightskin,adult,male,spy,hero
+Indiana Jones|Indiana Jones|movie|Indiana Jones|brown,shorthair,lightskin,adult,male,hero,scientist
+Forrest Gump|Forrest Gump|movie|Forrest Gump|brown,shorthair,lightskin,adult,male,hero
+Ellen Ripley|Alien|horror|Alien|brown,shorthair,lightskin,adult,female,hero,space
+Jason Voorhees|Friday the 13th|horror|Friday the 13th|brown,bald,fair,adult,male,monster,villain,mask
+Freddy Krueger|Nightmare on Elm Street|horror|Nightmare on Elm Street|brown,bald,fair,adult,male,villain,scar
+Dracula|Dracula|horror|Classic Literature|black,shorthair,slickedback,fair,adult,male,vampire,villain
+Frankenstein's Monster|Frankenstein|horror|Classic Literature|black,shorthair,fair,adult,male,monster
+Zeus|Greek Mythology|mythology|Greek Mythology|white,longhair,wavyhair,tan,elder,male,god,king
+Hades|Greek Mythology|mythology|Greek Mythology|black,longhair,straighthair,fair,adult,male,god,villain
+Athena|Greek Mythology|mythology|Greek Mythology|brown,longhair,wavyhair,tan,adult,female,god,warrior
+Hercules|Greek Mythology|mythology|Greek Mythology|brown,shorthair,curlyhair,tan,adult,male,god,athlete
+Thor (Norse)|Norse Mythology|mythology|Norse Mythology|red,longhair,wavyhair,fair,adult,male,god,knight
+Rama|Ramayana|mythology|Indian Mythology|black,shorthair,curlyhair,tan,adult,male,god,hero
+Krishna|Mahabharata|mythology|Indian Mythology|black,longhair,curlyhair,tan,young,male,god,hero
+Shiva|Indian Mythology|mythology|Indian Mythology|white,longhair,curlyhair,tan,adult,male,god
+Hanuman|Ramayana|folklore|Indian Mythology|orange,shorthair,curlyhair,tan,adult,male,god,hero
+Arjuna|Mahabharata|mythology|Indian Mythology|black,longhair,straighthair,tan,adult,male,hero,knight
+Karna|Mahabharata|mythology|Indian Mythology|black,longhair,straighthair,tan,adult,male,hero,knight
+Rani Lakshmibai|Indian History|folklore|Indian Folklore|black,longhair,straighthair,tan,adult,female,hero,knight
+Chhota Bheem|Chhota Bheem|children|Indian Animation|black,shorthair,messyhair,tan,child,male,hero
+Mario|Super Mario|nintendo|Super Mario|brown,shorthair,lightskin,adult,male,hero,athlete
+Luigi|Super Mario|nintendo|Super Mario|brown,shorthair,lightskin,adult,male,hero,sidekick
+Princess Peach|Super Mario|nintendo|Super Mario|blonde,longhair,wavyhair,fair,adult,female,princess
+Bowser|Super Mario|nintendo|Super Mario|red,shorthair,spikyhair,tan,adult,male,villain,dragon
+Link|The Legend of Zelda|nintendo|The Legend of Zelda|blonde,shorthair,lightskin,young,male,hero,knight
+Zelda|The Legend of Zelda|nintendo|The Legend of Zelda|blonde,longhair,straighthair,fair,young,female,princess,wizard
+Kirby|Kirby|nintendo|Kirby|pink,bald,pink,child,nb,mascot,hero
+Pikachu (Go)|Pokemon|game|Pokemon|orange,shorthair,spikyhair,fair,child,nb,animal,mascot
+Lara Croft|Tomb Raider|game|Tomb Raider|brown,longhair,ponytail,lightskin,adult,female,hero,adventurer
+Solid Snake|Metal Gear|game|Metal Gear|black,shorthair,lightskin,adult,male,spy,hero
+Sonic the Hedgehog|Sonic|game|Sonic|blue,shorthair,spikyhair,blue,adult,male,hero,athlete
+Elena of Avalor|Disney|disney|Disney|black,longhair,wavyhair,tan,teen,female,princess
+Moana|Disney|disney|Disney|black,longhair,wavyhair,tan,teen,female,hero
+Russell|Up|disney|Disney|brown,shorthair,lightskin,child,male,hero
+Dory|Finding Nemo|disney|Disney|blue,bald,blue,adult,female,animal,sidekick
