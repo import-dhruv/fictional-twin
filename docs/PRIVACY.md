@@ -12,8 +12,12 @@ Fictional Twin is designed so that your selfie never becomes somebody else's dat
 - **No sensitive inference.** The engine measures only directly visible appearance (colour
   distribution, hair shape/coverage, face proportions, accessory cues). It does not infer or
   record race, ethnicity, gender identity, sexuality, religion, health, or personality.
-- **No third-party image upload.** Reference portraits are generated locally from metadata; the
-  app does not send your photo to an external vision API in the default configuration.
+- **No third-party image upload.** Face detection and recognition (YuNet + SFace) run locally in
+  the backend. Your photo is never sent to an external vision API.
+- **Reference images.** Character stills are fetched at build time from Wikipedia article lead
+  images and cached locally; source pages are recorded in `photo_index.json`. Some are non-free
+  editorial images used here for a non-commercial demonstration — review licences before
+  commercial deployment. Characters without a real image use locally generated illustrations.
 - **Limits.** Uploads are capped at 10 MB and accept only JPG/PNG/WEBP (validated by magic bytes
   and image decoding). Per-client rate limiting prevents abuse.
 - **Optional neural backend.** If you explicitly configure an OpenCLIP model, inference runs
