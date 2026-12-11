@@ -57,7 +57,8 @@ export async function startAnalysis(file: File, signal?: AbortSignal): Promise<A
 
   let response: Response;
   try {
-    response = await fetch(`${API_BASE_URL}/api/analyze`, {
+    const sync = process.env.NEXT_PUBLIC_API_MODE === "sync" ? "?sync=1" : "";
+    response = await fetch(`${API_BASE_URL}/api/analyze${sync}`, {
       method: "POST",
       body: form,
       signal,

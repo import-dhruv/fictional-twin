@@ -89,12 +89,21 @@ class JobManager:
         self.limiter = RateLimiter(settings.rate_limit_per_minute)
         self._cleanup_task: asyncio.Task[None] | None = None
 
-    def submit(self, data: bytes, client_key: str) -> Job:
+    def create(self, data: bytes) -> Job:
+        """Create a job without scheduling it (used by the sync serverless path)."""
         job = Job(id="ft_" + secrets.token_urlsafe(12), image_bytes=data)
         with self._lock:
             self._jobs[job.id] = job
+        return job
+
+    def submit(self, data: bytes, client_key: str) -> Job:
+        job = self.create(data)
         asyncio.create_task(self._process(job))
         return job
+
+    async def process(self, job: Job) -> None:
+        """Run the pipeline inline — for stateless serverless deployments."""
+        await self._process(job)
 
     def get(self, job_id: str) -> Job | None:
         with self._lock:

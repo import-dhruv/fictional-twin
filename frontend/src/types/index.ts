@@ -6,6 +6,8 @@ export interface AnalyzeStartResponse {
   job_id: string;
   status: JobStatus;
   poll_url?: string;
+  /** Present when the serverless/sync mode is enabled. */
+  result?: AnalysisResult | null;
 }
 
 export interface JobStatusResponse {

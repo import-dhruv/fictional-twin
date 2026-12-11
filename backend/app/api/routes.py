@@ -5,7 +5,7 @@ from __future__ import annotations
 import io
 from datetime import datetime, timezone
 
-from fastapi import APIRouter, File, HTTPException, Request, UploadFile, status
+from fastapi import APIRouter, File, HTTPException, Query, Request, UploadFile, status
 from fastapi.responses import Response
 
 from app import __version__
@@ -112,7 +112,11 @@ def character_image(character_id: str) -> Response:
 
 
 @router.post("/analyze", status_code=status.HTTP_202_ACCEPTED)
-async def analyze(request: Request, file: UploadFile = File(...)) -> dict[str, object]:
+async def analyze(
+    request: Request,
+    file: UploadFile = File(...),
+    sync: bool = Query(False, description="Process inline and return the result (serverless mode)"),
+) -> dict[str, object]:
     if not engine.ready:
         raise HTTPException(status.HTTP_503_SERVICE_UNAVAILABLE, "The multiverse index is warming up. Try again in a moment.")
 
@@ -130,6 +134,19 @@ async def analyze(request: Request, file: UploadFile = File(...)) -> dict[str, o
     valid = any(head.startswith(prefix) for prefix in MAGIC) or _is_webp(head)
     if not valid:
         raise HTTPException(status.HTTP_400_BAD_REQUEST, "Use a JPG, PNG or WEBP image.")
+
+    if sync:
+        # Stateless/serverless path: one invocation performs the whole analysis.
+        job = jobs.create(data)
+        await jobs.process(job)
+        if job.status == "failed" or job.result is None:
+            raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, job.error or "Analysis failed. Please retry.")
+        return {
+            "job_id": job.id,
+            "status": "complete",
+            "result": job.result,
+            "submitted_at": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
+        }
 
     job = jobs.submit(data, client)
     return {

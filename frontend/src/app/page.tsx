@@ -72,6 +72,12 @@ export default function Home() {
     try {
       const data = await startAnalysis(candidate, controller.signal);
       if (requestId !== requestIdRef.current) return;
+      if (data.result) {
+        // Serverless mode: the analysis completed inside the upload request.
+        setResult(data.result);
+        setView("result");
+        return;
+      }
       setJobId(data.job_id);
     } catch (startError) {
       if (controller.signal.aborted || requestId !== requestIdRef.current) return;
