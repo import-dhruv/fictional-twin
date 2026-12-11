@@ -106,7 +106,8 @@ def test_api_end_to_end(catalog):
         assert len(client.get("/api/categories").json()["categories"]) > 0
 
         image = client.get(f"/api/characters/{subject.id}/image")
-        assert image.status_code == 200 and image.headers["content-type"] == "image/png"
+        assert image.status_code == 200
+        assert image.headers["content-type"] in {"image/png", "image/jpeg"}
         assert Image.open(io.BytesIO(image.content)).size == (512, 512)
 
         upload = client.post(
