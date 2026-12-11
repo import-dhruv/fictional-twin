@@ -226,6 +226,13 @@ export async function generateResultCard(result: AnalysisResult): Promise<Blob> 
   ctx.fillStyle = "rgba(255,255,255,0.55)";
   ctx.font = "600 20px 'Plus Jakarta Sans', system-ui, sans-serif";
   ctx.fillText("ENTERTAINMENT SCORE  ·  JUST FOR FUN", 78, metaY + metaLines.length * 30 + 8);
+  ctx.fillStyle = "#ff6bcb";
+  ctx.font = "700 18px 'Plus Jakarta Sans', system-ui, sans-serif";
+  ctx.fillText(
+    match.image_kind === "photo" ? "REAL CHARACTER IMAGE" : "GENERATED REFERENCE PORTRAIT",
+    78,
+    metaY + metaLines.length * 30 + 36,
+  );
 
   // Explanation quote card
   const quoteY = 620;

@@ -91,6 +91,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Catcf-logo.png/500px-Catcf-logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "azula-avatar-the-last-airbender-98e839",
+  "name": "Azula",
+  "file": "azula-avatar-the-last-airbender-98e839.jpg",
+  "source": "https://en.wikipedia.org/wiki/Azula",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/Azula.png/330px-Azula.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "baba-yaga-slavic-folklore-9f303b",
   "name": "Baba Yaga",
   "file": "baba-yaga-slavic-folklore-9f303b.jpg",
@@ -217,11 +224,25 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Jaguar%27s_%27Perfect_Ten%27_-_Most_important_and_iconic_Jaguar_cars_%28-2022464677%29.jpg/500px-Jaguar%27s_%27Perfect_Ten%27_-_Most_important_and_iconic_Jaguar_cars_%28-2022464677%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "broly-dragon-ball-bbf4de",
+  "name": "Broly",
+  "file": "broly-dragon-ball-bbf4de.jpg",
+  "source": "https://en.wikipedia.org/wiki/Broly",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/34/Broly_DBS_Movie.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
   "id": "captain-hook-peter-pan-584880",
   "name": "Captain Hook",
   "file": "captain-hook-peter-pan-584880.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Captain_Hook.PNG/500px-Captain_Hook.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "carmela-soprano-the-sopranos-88c858",
+  "name": "Carmela Soprano",
+  "file": "carmela-soprano-the-sopranos-88c858.jpg",
+  "source": "https://en.wikipedia.org/wiki/Carmela_Soprano",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f1/Carmela_Soprano.jpg/330px-Carmela_Soprano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "catherine-earnshaw-wuthering-heights-56efa8",
@@ -287,6 +308,20 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cendrillon.jpg/500px-Cendrillon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "clayface-dc-comics-49602d",
+  "name": "Clayface",
+  "file": "clayface-dc-comics-49602d.jpg",
+  "source": "https://en.wikipedia.org/wiki/Clayface",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8d/Clayfaces.jpg/330px-Clayfaces.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "cloud-strife-final-fantasy-vii-9d590b",
+  "name": "Cloud Strife",
+  "file": "cloud-strife-final-fantasy-vii-9d590b.jpg",
+  "source": "https://en.wikipedia.org/wiki/Cloud_Strife",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9e/Cloud_Strife.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
   "id": "clown-spawn-b4878b",
   "name": "Clown",
   "file": "clown-spawn-b4878b.jpg",
@@ -294,11 +329,32 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Auguste_clown_reading_a_book_upside-down.jpg/500px-Auguste_clown_reading_a_book_upside-down.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "cobra-bubbles-lilo-and-stitch-58a1ed",
+  "name": "Cobra Bubbles",
+  "file": "cobra-bubbles-lilo-and-stitch-58a1ed.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_Lilo_%26_Stitch_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/LiloStitchCharacters.jpg/330px-LiloStitchCharacters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "connie-maheswaran-steven-universe-c8e288",
+  "name": "Connie Maheswaran",
+  "file": "connie-maheswaran-steven-universe-c8e288.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_Steven_Universe_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/54/Steven_Universe_Future_characters.jpg/330px-Steven_Universe_Future_characters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "cosette-les-miserables-edb65e",
   "name": "Cosette",
   "file": "cosette-les-miserables-edb65e.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cosette-sweeping-les-miserables-emile-bayard-1862.jpg/500px-Cosette-sweeping-les-miserables-emile-bayard-1862.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "count-dracula-dracula-40716c",
+  "name": "Count Dracula",
+  "file": "count-dracula-dracula-40716c.jpg",
+  "source": "https://en.wikipedia.org/wiki/Count_Dracula",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Dracula_-_Front_Cover_1919_Edition_%28cropped%29.jpg/330px-Dracula_-_Front_Cover_1919_Edition_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "creed-bratton-the-office-b90df9",
@@ -315,11 +371,39 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Serengeti_Cyborg%2C_by_Fanuel_Leul.jpg/500px-Serengeti_Cyborg%2C_by_Fanuel_Leul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "dante-devil-may-cry-262c02",
+  "name": "Dante",
+  "file": "dante-devil-may-cry-262c02.jpg",
+  "source": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Bargello_-_Kapelle_Fresko_2a.jpg/330px-Bargello_-_Kapelle_Fresko_2a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "david-copperfield-david-copperfield-18fb19",
   "name": "David Copperfield",
   "file": "david-copperfield-david-copperfield-18fb19.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/50/Copperfield_cover_serial.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": "david-lilo-and-stitch-e6913a",
+  "name": "David",
+  "file": "david-lilo-and-stitch-e6913a.jpg",
+  "source": "https://en.wikipedia.org/wiki/David",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/King_David%2C_the_King_of_Israel.jpg/330px-King_David%2C_the_King_of_Israel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "daxter-jak-and-daxter-c5713c",
+  "name": "Daxter",
+  "file": "daxter-jak-and-daxter-c5713c.jpg",
+  "source": "https://en.wikipedia.org/wiki/Characters_of_the_Jak_and_Daxter_series",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/87/Jak%2C_Daxter%2C_Damas.png/330px-Jak%2C_Daxter%2C_Damas.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "denki-kaminari-my-hero-academia-a3beec",
+  "name": "Denki Kaminari",
+  "file": "denki-kaminari-my-hero-academia-a3beec.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cb/Mhacharacters.jpg/330px-Mhacharacters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "denver-money-heist-b51ed8",
@@ -355,6 +439,13 @@
   "file": "dr-watson-sherlock-holmes-6f0391.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sherlock_Holmes_%26_Watson_-_The_Greek_Interpreter_-_Sidney_Paget.jpg/500px-Sherlock_Holmes_%26_Watson_-_The_Greek_Interpreter_-_Sidney_Paget.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "dracule-mihawk-one-piece-dc440f",
+  "name": "Dracule Mihawk",
+  "file": "dracule-mihawk-one-piece-dc440f.jpg",
+  "source": "https://en.wikipedia.org/wiki/Four_Emperors_(One_Piece)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/17/Four_Emperors.png/330px-Four_Emperors.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "dragon-shrek-3a87d7",
@@ -476,6 +567,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Finn_the_Human_character.svg/500px-Finn_the_Human_character.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "forrest-gump-forrest-gump-9f2bb1",
+  "name": "Forrest Gump",
+  "file": "forrest-gump-forrest-gump-9f2bb1.jpg",
+  "source": "https://en.wikipedia.org/wiki/Forrest_Gump",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/67/Forrest_Gump_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
   "id": "frank-hardy-the-hardy-boys-a0fcb7",
   "name": "Frank Hardy",
   "file": "frank-hardy-the-hardy-boys-a0fcb7.jpg",
@@ -497,6 +595,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Frigg_by_Doepler.jpg/500px-Frigg_by_Doepler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "fumikage-tokoyami-my-hero-academia-49108e",
+  "name": "Fumikage Tokoyami",
+  "file": "fumikage-tokoyami-my-hero-academia-49108e.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cb/Mhacharacters.jpg/330px-Mhacharacters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "garnet-steven-universe-fd1dd2",
   "name": "Garnet",
   "file": "garnet-steven-universe-fd1dd2.jpg",
@@ -516,6 +621,13 @@
   "file": "gawain-king-arthur-571dd4.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Arthur-Pyle_Sir_Gawaine_the_Son_of_Lot%2C_King_of_Orkney.JPG/500px-Arthur-Pyle_Sir_Gawaine_the_Son_of_Lot%2C_King_of_Orkney.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "genie-aladdin-d4a84d",
+  "name": "Genie",
+  "file": "genie-aladdin-d4a84d.jpg",
+  "source": "https://en.wikipedia.org/wiki/Jinn",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Shah_Namah%2C_the_Persian_Epic_of_the_Kings_Wellcome_L0035191.jpg/330px-Shah_Namah%2C_the_Persian_Epic_of_the_Kings_Wellcome_L0035191.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "george-mcfly-back-to-the-future-042809",
@@ -560,6 +672,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Catcf-logo.png/500px-Catcf-logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "greg-universe-steven-universe-553155",
+  "name": "Greg Universe",
+  "file": "greg-universe-steven-universe-553155.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_Steven_Universe_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/54/Steven_Universe_Future_characters.jpg/330px-Steven_Universe_Future_characters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "gretel-hansel-and-gretel-b0956e",
   "name": "Gretel",
   "file": "gretel-hansel-and-gretel-b0956e.jpg",
@@ -581,11 +700,32 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Peter_von_Cornelius_Hagen_versenkt_den_Nibelungenhort_1859.jpg/500px-Peter_von_Cornelius_Hagen_versenkt_den_Nibelungenhort_1859.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "gwen-tennyson-ben-10-ca37c7",
+  "name": "Gwen Tennyson",
+  "file": "gwen-tennyson-ben-10-ca37c7.jpg",
+  "source": "https://en.wikipedia.org/wiki/Gwen_Tennyson",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/be/Gwen_Tennyson.png/330px-Gwen_Tennyson.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "hades-lore-olympus-c262d2",
   "name": "Hades",
   "file": "hades-lore-olympus-c262d2.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Persephone_Hades_BM_Vase_E82_%28cropped%29.jpg/500px-Persephone_Hades_BM_Vase_E82_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "hank-maclean-fallout-667cee",
+  "name": "Hank MacLean",
+  "file": "hank-maclean-fallout-667cee.jpg",
+  "source": "https://en.wikipedia.org/wiki/Fallout_(American_TV_series)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Fallout_television_series_logo.svg/330px-Fallout_television_series_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "hannibal-lecter-the-silence-of-the-lambs-e6c813",
+  "name": "Hannibal Lecter",
+  "file": "hannibal-lecter-the-silence-of-the-lambs-e6c813.jpg",
+  "source": "https://en.wikipedia.org/wiki/Hannibal_Lecter",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6e/Hannibal_Lecter_in_Silence_of_the_Lambs.jpg/330px-Hannibal_Lecter_in_Silence_of_the_Lambs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "hansel-hansel-and-gretel-e65389",
@@ -602,6 +742,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Hanuman_Statue_at_Sidhheshwar_Temple%2C_Chhindwara%2C_MP.jpg/500px-Hanuman_Statue_at_Sidhheshwar_Temple%2C_Chhindwara%2C_MP.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "harry-potter-harry-potter-8b04f0",
+  "name": "Harry Potter",
+  "file": "harry-potter-harry-potter-8b04f0.jpg",
+  "source": "https://en.wikipedia.org/wiki/Harry_Potter",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Harry_Potter_logo.svg/330px-Harry_Potter_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "haydee-the-count-of-monte-cristo-d34844",
   "name": "Haydee",
   "file": "haydee-the-count-of-monte-cristo-d34844.jpg",
@@ -614,6 +761,13 @@
   "file": "hazel-saga-a51a21.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Corylus_avellana_0001.JPG/500px-Corylus_avellana_0001.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "heimdall-god-of-war-fdbbbe",
+  "name": "Heimdall",
+  "file": "heimdall-god-of-war-fdbbbe.jpg",
+  "source": "https://en.wikipedia.org/wiki/Heimdall",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Nils_Asplund_-_Heimdal.jpg/330px-Nils_Asplund_-_Heimdal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "hera-lore-olympus-b316d9",
@@ -644,6 +798,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Hornet.jpg/500px-Hornet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "huey-duck-mickey-mouse-1e29b9",
+  "name": "Huey Duck",
+  "file": "huey-duck-mickey-mouse-1e29b9.jpg",
+  "source": "https://en.wikipedia.org/wiki/Huey%2C_Dewey%2C_and_Louie",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/af/Louie_Dewey_and_Huey.png/330px-Louie_Dewey_and_Huey.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "humpty-dumpty-puss-in-boots-10bbe6",
   "name": "Humpty Dumpty",
   "file": "humpty-dumpty-puss-in-boots-10bbe6.jpg",
@@ -670,6 +831,13 @@
   "file": "inspector-lestrade-sherlock-holmes-ecff0c.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/The_Adventure_of_the_Cardboard_Box_06_-_Lestrade.jpg/500px-The_Adventure_of_the_Cardboard_Box_06_-_Lestrade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "iroh-avatar-the-last-airbender-c3ea85",
+  "name": "Iroh",
+  "file": "iroh-avatar-the-last-airbender-c3ea85.jpg",
+  "source": "https://en.wikipedia.org/wiki/Iroh",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bb/General_Iroh.jpg/330px-General_Iroh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "isis-egyptian-mythology-56166b",
@@ -714,6 +882,20 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Squid_Game_2021_vector_logo.svg/500px-Squid_Game_2021_vector_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "jasmine-aladdin-00efb6",
+  "name": "Jasmine",
+  "file": "jasmine-aladdin-00efb6.jpg",
+  "source": "https://en.wikipedia.org/wiki/Jasmine",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Common_Jasmine.jpg/330px-Common_Jasmine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "jasper-hale-twilight-97936c",
+  "name": "Jasper Hale",
+  "file": "jasper-hale-twilight-97936c.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_Twilight_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Newmoon_cullens.jpg/330px-Newmoon_cullens.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "javert-les-miserables-b807cc",
   "name": "Javert",
   "file": "javert-les-miserables-b807cc.jpg",
@@ -756,6 +938,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg/500px-Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "jonas-kahnwald-dark-9545d1",
+  "name": "Jonas Kahnwald",
+  "file": "jonas-kahnwald-dark-9545d1.jpg",
+  "source": "https://en.wikipedia.org/wiki/Jonas_Kahnwald",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e4/Louis_Hofmann_as_Jonas_Kahnwald.jpg/330px-Louis_Hofmann_as_Jonas_Kahnwald.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "jupiter-roman-mythology-cd896b",
   "name": "Jupiter",
   "file": "jupiter-roman-mythology-cd896b.jpg",
@@ -768,6 +957,20 @@
   "file": "kaido-one-piece-f1fa85.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/TokaidoHakone.jpg/500px-TokaidoHakone.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "kallen-stadtfeld-code-geass-9e8bec",
+  "name": "Kallen Stadtfeld",
+  "file": "kallen-stadtfeld-code-geass-9e8bec.jpg",
+  "source": "https://en.wikipedia.org/wiki/Kallen_Stadtfeld",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/18/Codegeass2406LG-1-.jpg/330px-Codegeass2406LG-1-.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "kanao-tsuyuri-demon-slayer-400409",
+  "name": "Kanao Tsuyuri",
+  "file": "kanao-tsuyuri-demon-slayer-400409.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_characters",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/2e/KnY_characters.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  },
  {
   "id": "kashibai-bajirao-mastani-0d0172",
@@ -789,6 +992,13 @@
   "file": "king-arthur-king-arthur-07c61f.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Arth_tapestry2.jpg/500px-Arth_tapestry2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "king-one-punch-man-938a15",
+  "name": "King",
+  "file": "king-one-punch-man-938a15.jpg",
+  "source": "https://en.wikipedia.org/wiki/King",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aachen_Domschatz_Bueste1.jpg/330px-Aachen_Domschatz_Bueste1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "koschei-slavic-folklore-ce3e71",
@@ -847,6 +1057,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Leprechaun_ill_artlibre_jnl.png/500px-Leprechaun_ill_artlibre_jnl.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "lightning-final-fantasy-xiii-3766ed",
+  "name": "Lightning",
+  "file": "lightning-final-fantasy-xiii-3766ed.jpg",
+  "source": "https://en.wikipedia.org/wiki/Lightning",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg/330px-Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "lisza-sword-art-online-237f69",
   "name": "Lisza",
   "file": "lisza-sword-art-online-237f69.jpg",
@@ -880,6 +1097,13 @@
   "file": "lorraine-mcfly-back-to-the-future-7c6ea2.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Back-to-the-future-logo.svg/500px-Back-to-the-future-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "louie-duck-mickey-mouse-a99a5a",
+  "name": "Louie Duck",
+  "file": "louie-duck-mickey-mouse-a99a5a.jpg",
+  "source": "https://en.wikipedia.org/wiki/Huey%2C_Dewey%2C_and_Louie",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/af/Louie_Dewey_and_Huey.png/330px-Louie_Dewey_and_Huey.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "lucas-sinclair-stranger-things-3bf02f",
@@ -966,6 +1190,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/500px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "maui-moana-4fc5ee",
+  "name": "Maui",
+  "file": "maui-moana-4fc5ee.jpg",
+  "source": "https://en.wikipedia.org/wiki/Maui",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Maui_Landsat_Photo.jpg/330px-Maui_Landsat_Photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "max-mayfield-stranger-things-4015f9",
   "name": "Max Mayfield",
   "file": "max-mayfield-stranger-things-4015f9.jpg",
@@ -978,6 +1209,13 @@
   "file": "medusa-greek-mythology-35fcd2.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Gorgona_pushkin.jpg/500px-Gorgona_pushkin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "mei-hatsume-my-hero-academia-7dab11",
+  "name": "Mei Hatsume",
+  "file": "mei-hatsume-my-hero-academia-7dab11.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cb/Mhacharacters.jpg/330px-Mhacharacters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "merlin-king-arthur-69874d",
@@ -999,6 +1237,20 @@
   "file": "mike-teavee-charlie-and-the-chocolate-factory-ecfa6b.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Catcf-logo.png/500px-Catcf-logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "minnie-mouse-mickey-mouse-82218a",
+  "name": "Minnie Mouse",
+  "file": "minnie-mouse-mickey-mouse-82218a.jpg",
+  "source": "https://en.wikipedia.org/wiki/Minnie_Mouse",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Minnie_Mouse.svg/330px-Minnie_Mouse.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "miss-marple-miss-marple-62df68",
+  "name": "Miss Marple",
+  "file": "miss-marple-miss-marple-62df68.jpg",
+  "source": "https://en.wikipedia.org/wiki/Miss_Marple",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/4e/Joan_Hickson_as_Miss_Marple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  },
  {
   "id": "monkey-kung-fu-panda-0f07aa",
@@ -1050,6 +1302,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nairobi_skyline_from_Gem_Hotel.jpg/500px-Nairobi_skyline_from_Gem_Hotel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "nala-the-lion-king-5a45c3",
+  "name": "Nala",
+  "file": "nala-the-lion-king-5a45c3.jpg",
+  "source": "https://en.wikipedia.org/wiki/Nala",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Raja_Ravi_Varma_-_Mahabharata_-_NalaDamayanti.jpg/330px-Raja_Ravi_Varma_-_Mahabharata_-_NalaDamayanti.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "nancy-drew-nancy-drew-b9670c",
   "name": "Nancy Drew",
   "file": "nancy-drew-nancy-drew-b9670c.jpg",
@@ -1071,6 +1330,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Trifid_Nebula_by_Deddy_Dayag.jpg/500px-Trifid_Nebula_by_Deddy_Dayag.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "nico-robin-one-piece-2c8d43",
+  "name": "Nico Robin",
+  "file": "nico-robin-one-piece-2c8d43.jpg",
+  "source": "https://en.wikipedia.org/wiki/Nico_Robin",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nico_Robin_%28One_Piece_Odyssey%29.jpg/330px-Nico_Robin_%28One_Piece_Odyssey%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "norman-bates-psycho-40d168",
   "name": "Norman Bates",
   "file": "norman-bates-psycho-40d168.jpg",
@@ -1078,11 +1344,18 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Anthony_Perkins_Psycho_Publicity_Photo_%28cropped_3%29.jpg/500px-Anthony_Perkins_Psycho_Publicity_Photo_%28cropped_3%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
-  "id": "odin-norse-mythology-d105c8",
-  "name": "Odin",
-  "file": "odin-norse-mythology-d105c8.jpg",
-  "source": "https://en.wikipedia.org",
-  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Georg_von_Rosen_-_Oden_som_vandringsman%2C_1886_%28Odin%2C_the_Wanderer%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "id": "nunnally-lamperouge-code-geass-5f4873",
+  "name": "Nunnally Lamperouge",
+  "file": "nunnally-lamperouge-code-geass-5f4873.jpg",
+  "source": "https://en.wikipedia.org/wiki/Nunnally_Lamperouge",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/70/Code_Geass_-_Lelouch_of_the_Rebellion_R2_-_02_030_0001.jpg/330px-Code_Geass_-_Lelouch_of_the_Rebellion_R2_-_02_030_0001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "obi-wan-kenobi-star-wars-1f9e78",
+  "name": "Obi-Wan Kenobi",
+  "file": "obi-wan-kenobi-star-wars-1f9e78.jpg",
+  "source": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/32/Ben_Kenobi.png/330px-Ben_Kenobi.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "oh-il-nam-squid-game-47f755",
@@ -1099,11 +1372,39 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Olivertwist_front.jpg/500px-Olivertwist_front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "omar-little-the-wire-c31d77",
+  "name": "Omar Little",
+  "file": "omar-little-the-wire-c31d77.jpg",
+  "source": "https://en.wikipedia.org/wiki/Omar_Little",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b7/Omar_Little.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": "orochimaru-naruto-5d8a81",
+  "name": "Orochimaru",
+  "file": "orochimaru-naruto-5d8a81.jpg",
+  "source": "https://en.wikipedia.org/wiki/Orochimaru",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%22JIRAIYA_GOKETSU_MONOGATARI%22%2C_from_the_series_%22ODORI_KEIYO_GEDAI_ZUKUSHI%22.jpg/330px-%22JIRAIYA_GOKETSU_MONOGATARI%22%2C_from_the_series_%22ODORI_KEIYO_GEDAI_ZUKUSHI%22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "padme-amidala-star-wars-c19c60",
+  "name": "Padme Amidala",
+  "file": "padme-amidala-star-wars-c19c60.jpg",
+  "source": "https://en.wikipedia.org/wiki/Padm%C3%A9_Amidala",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ee/Amidala.png/330px-Amidala.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "panda-we-bare-bears-aca778",
   "name": "Panda",
   "file": "panda-we-bare-bears-aca778.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/500px-Grosser_Panda.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "panic-hercules-015fe1",
+  "name": "Panic",
+  "file": "panic-hercules-015fe1.jpg",
+  "source": "https://en.wikipedia.org/wiki/Panic",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_expression_of_the_emotions_in_man_and_animals_%281872%29_%2814785143685%29.jpg/330px-The_expression_of_the_emotions_in_man_and_animals_%281872%29_%2814785143685%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "papyrus-undertale-5fcf23",
@@ -1118,6 +1419,13 @@
   "file": "parasite-dc-comics-cb8e8f.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG/500px-Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "patrick-star-spongebob-squarepants-ec5fa8",
+  "name": "Patrick Star",
+  "file": "patrick-star-spongebob-squarepants-ec5fa8.jpg",
+  "source": "https://en.wikipedia.org/wiki/Patrick_Star",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Patrick_Star_character.png/330px-Patrick_Star_character.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "paul-bunyan-american-folklore-0c3bab",
@@ -1146,6 +1454,13 @@
   "file": "persephone-lore-olympus-cd4cef.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Terracotta_votive_plaque_from_Eleusis%2C_450_BC%2C_NAMA%2C_190875.jpg/500px-Terracotta_votive_plaque_from_Eleusis%2C_450_BC%2C_NAMA%2C_190875.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "peter-pevensie-the-chronicles-of-narnia-f977c7",
+  "name": "Peter Pevensie",
+  "file": "peter-pevensie-the-chronicles-of-narnia-f977c7.jpg",
+  "source": "https://en.wikipedia.org/wiki/Peter_Pevensie",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/37/Peterprincecaspianmovie.jpg/330px-Peterprincecaspianmovie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "philip-marlowe-the-big-sleep-3dcda3",
@@ -1183,6 +1498,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Marine_microplankton.jpg/500px-Marine_microplankton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "pocahontas-pocahontas-0e3515",
+  "name": "Pocahontas",
+  "file": "pocahontas-pocahontas-0e3515.jpg",
+  "source": "https://en.wikipedia.org/wiki/Pocahontas",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Pocahontas_by_Simon_van_de_Passe_%281616%29.png/330px-Pocahontas_by_Simon_van_de_Passe_%281616%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "poison-ivy-dc-comics-b78ce2",
   "name": "Poison Ivy",
   "file": "poison-ivy-dc-comics-b78ce2.jpg",
@@ -1197,6 +1519,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Statue_of_Poseidon_NAMA_235_%28DerHexer%29%2C_part_2.JPG/500px-Statue_of_Poseidon_NAMA_235_%28DerHexer%29%2C_part_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "president-snow-the-hunger-games-fc056f",
+  "name": "President Snow",
+  "file": "president-snow-the-hunger-games-fc056f.jpg",
+  "source": "https://en.wikipedia.org/wiki/Coriolanus_Snow",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6e/Coriolanus_Snow_%28Blyth_and_Sutherland%29.png/330px-Coriolanus_Snow_%28Blyth_and_Sutherland%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "pride-fullmetal-alchemist-1fc9f6",
   "name": "Pride",
   "file": "pride-fullmetal-alchemist-1fc9f6.jpg",
@@ -1209,6 +1538,13 @@
   "file": "prince-charming-cinderella-39741c.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Prince_of_Sleeping_Beauty.jpg/500px-Prince_of_Sleeping_Beauty.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "prince-eric-the-little-mermaid-0a37cc",
+  "name": "Prince Eric",
+  "file": "prince-eric-the-little-mermaid-0a37cc.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_The_Little_Mermaid_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/92/Disney_Little_Mermaid_characters.jpg/330px-Disney_Little_Mermaid_characters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "professor-moriarty-sherlock-holmes-aa1e13",
@@ -1253,6 +1589,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Radharani_10.JPG/500px-Radharani_10.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "raditz-dragon-ball-46904e",
+  "name": "Raditz",
+  "file": "raditz-dragon-ball-46904e.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/68/Dragon_Ball_Cast.PNG/330px-Dragon_Ball_Cast.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "rahul-khanna-kuch-kuch-hota-hai-18de55",
   "name": "Rahul Khanna",
   "file": "rahul-khanna-kuch-kuch-hota-hai-18de55.jpg",
@@ -1295,11 +1638,32 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/3782_Common_Raven_in_flight.jpg/500px-3782_Common_Raven_in_flight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "recovery-girl-my-hero-academia-f5395c",
+  "name": "Recovery Girl",
+  "file": "recovery-girl-my-hero-academia-f5395c.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cb/Mhacharacters.jpg/330px-Mhacharacters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "reiner-braun-attack-on-titan-80fc54",
   "name": "Reiner Braun",
   "file": "reiner-braun-attack-on-titan-80fc54.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Reiner_Braun._Nein_zu_Kriegen_2023_02.jpg/500px-Reiner_Braun._Nein_zu_Kriegen_2023_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "rex-mason-generator-rex-f898d3",
+  "name": "Rex Mason",
+  "file": "rex-mason-generator-rex-f898d3.jpg",
+  "source": "https://en.wikipedia.org/wiki/Rex_Mason",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Rex_Mason%2C_1950.jpg/330px-Rex_Mason%2C_1950.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "richard-watterson-the-amazing-world-of-gumball-a87e45",
+  "name": "Richard Watterson",
+  "file": "richard-watterson-the-amazing-world-of-gumball-a87e45.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_The_Amazing_World_of_Gumball_characters",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/en/2/26/Amazing_World_of_Gumball_Wattersons.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  },
  {
   "id": "robin-hood-robin-hood-5b1ae3",
@@ -1351,6 +1715,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Monumento_a_Cervantes_%28Madrid%29_10b.jpg/500px-Monumento_a_Cervantes_%28Madrid%29_10b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "sandy-cheeks-spongebob-squarepants-63277d",
+  "name": "Sandy Cheeks",
+  "file": "sandy-cheeks-spongebob-squarepants-63277d.jpg",
+  "source": "https://en.wikipedia.org/wiki/Sandy_Cheeks",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Sandy_Cheeks_%28transparent%29.png/330px-Sandy_Cheeks_%28transparent%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "scar-the-lion-king-c352ac",
   "name": "Scar",
   "file": "scar-the-lion-king-c352ac.jpg",
@@ -1363,6 +1734,13 @@
   "file": "scarecrow-dc-comics-cbdf46.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kakashi2.jpg/500px-Kakashi2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "sephiroth-final-fantasy-vii-db7a50",
+  "name": "Sephiroth",
+  "file": "sephiroth-final-fantasy-vii-db7a50.jpg",
+  "source": "https://en.wikipedia.org/wiki/Sefirot",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ktreewnames.png/330px-Ktreewnames.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "sherlock-holmes-sherlock-holmes-12223c",
@@ -1414,6 +1792,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/A_Child%27s_Book_of_Stories_The_Sleeping_Beauty.jpg/500px-A_Child%27s_Book_of_Stories_The_Sleeping_Beauty.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "sly-cooper-sly-cooper-77a03e",
+  "name": "Sly Cooper",
+  "file": "sly-cooper-sly-cooper-77a03e.jpg",
+  "source": "https://en.wikipedia.org/wiki/Sly_Cooper",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/87/Sly_Cooper_series.png/330px-Sly_Cooper_series.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "snow-white-snow-white-aacc17",
   "name": "Snow White",
   "file": "snow-white-snow-white-aacc17.jpg",
@@ -1421,11 +1806,46 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Snow_White_and_the_Seven_Dwarfs_2.png/500px-Snow_White_and_the_Seven_Dwarfs_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "spock-star-trek-764880",
+  "name": "Spock",
+  "file": "spock-star-trek-764880.jpg",
+  "source": "https://en.wikipedia.org/wiki/Spock",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Leonard_Nimoy_as_Spock_1967.jpg/330px-Leonard_Nimoy_as_Spock_1967.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "spongebob-squarepants-spongebob-squarepants-dde5c7",
+  "name": "SpongeBob SquarePants",
+  "file": "spongebob-squarepants-spongebob-squarepants-dde5c7.jpg",
+  "source": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/22/SpongeBob_SquarePants_logo_by_Nickelodeon.svg/330px-SpongeBob_SquarePants_logo_by_Nickelodeon.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "static-shock-dc-comics-2b6706",
+  "name": "Static Shock",
+  "file": "static-shock-dc-comics-2b6706.jpg",
+  "source": "https://en.wikipedia.org/wiki/Static_Shock",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/ae/Static_Shock_%28DC_Comics_animated_series%29_logo.svg/330px-Static_Shock_%28DC_Comics_animated_series%29_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "steven-universe-steven-universe-3061b9",
+  "name": "Steven Universe",
+  "file": "steven-universe-steven-universe-3061b9.jpg",
+  "source": "https://en.wikipedia.org/wiki/Steven_Universe",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/44/Steven_Universe_-_Title_Card.png/330px-Steven_Universe_-_Title_Card.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "storm-marvel-comics-fcdf46",
   "name": "Storm",
   "file": "storm-marvel-comics-fcdf46.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cloud_cumulonimbus_at_baltic_sea%281%29.jpg/500px-Cloud_cumulonimbus_at_baltic_sea%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "stringer-bell-the-wire-98033b",
+  "name": "Stringer Bell",
+  "file": "stringer-bell-the-wire-98033b.jpg",
+  "source": "https://en.wikipedia.org/wiki/Stringer_Bell",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b9/Stringer_Bell.jpg/330px-Stringer_Bell.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "sumo-clarence-3355fb",
@@ -1526,6 +1946,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/500px-Skyscrapers_of_Shinjuku_2009_January.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "tomura-shigaraki-my-hero-academia-7d0633",
+  "name": "Tomura Shigaraki",
+  "file": "tomura-shigaraki-my-hero-academia-7d0633.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cb/Mhacharacters.jpg/330px-Mhacharacters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "tony-soprano-the-sopranos-f9b9e4",
   "name": "Tony Soprano",
   "file": "tony-soprano-the-sopranos-f9b9e4.jpg",
@@ -1547,6 +1974,13 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Tsunade%2C_Orochimaru_and_Jiraiya.jpg/500px-Tsunade%2C_Orochimaru_and_Jiraiya.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "tyler-durden-fight-club-4ffb1d",
+  "name": "Tyler Durden",
+  "file": "tyler-durden-fight-club-4ffb1d.jpg",
+  "source": "https://en.wikipedia.org/wiki/The_Narrator_(Fight_Club)",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/The_Narrator_%28Edward_Norton%2C_left%29_and_Tyler_Durden_%28Brad_Pitt%2C_right%29_from_Fight_Club_%281999%29.jpg/330px-The_Narrator_%28Edward_Norton%2C_left%29_and_Tyler_Durden_%28Brad_Pitt%2C_right%29_from_Fight_Club_%281999%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "valka-how-to-train-your-dragon-27a497",
   "name": "Valka",
   "file": "valka-how-to-train-your-dragon-27a497.jpg",
@@ -1559,6 +1993,13 @@
   "file": "valkyrie-marvel-cinematic-universe-2b291b.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Historiska_museet_043.jpg/500px-Historiska_museet_043.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "van-helsing-dracula-e5049f",
+  "name": "Van Helsing",
+  "file": "van-helsing-dracula-e5049f.jpg",
+  "source": "https://en.wikipedia.org/wiki/Abraham_Van_Helsing",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dracula1931EdwardVanSloan.jpg/330px-Dracula1931EdwardVanSloan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
   "id": "venom-marvel-comics-2849f3",
@@ -1617,18 +2058,18 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Wasabia_japonica_4.JPG/500px-Wasabia_japonica_4.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "whis-dragon-ball-fbfcbd",
+  "name": "Whis",
+  "file": "whis-dragon-ball-fbfcbd.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/68/Dragon_Ball_Cast.PNG/330px-Dragon_Ball_Cast.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "william-tell-swiss-folklore-df12f1",
   "name": "William Tell",
   "file": "william-tell-swiss-folklore-df12f1.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Landesmuseum_Z%C3%BCrich_2010-09-20_14-38-14_ShiftN.jpg/500px-Landesmuseum_Z%C3%BCrich_2010-09-20_14-38-14_ShiftN.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
- },
- {
-  "id": "willy-wonka-charlie-and-the-chocolate-factory-297a6c",
-  "name": "Willy Wonka",
-  "file": "willy-wonka-charlie-and-the-chocolate-factory-297a6c.jpg",
-  "source": "https://en.wikipedia.org",
-  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/43/Charlie_and_the_Chocolate_Factory_%281964%29_front_cover%2C_first_US_edition_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  },
  {
   "id": "winnie-the-pooh-winnie-the-pooh-852b6a",
@@ -1652,10 +2093,24 @@
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Audhumla_by_Abildgaard.jpg/500px-Audhumla_by_Abildgaard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  {
+  "id": "yuzu-kurosaki-bleach-19565c",
+  "name": "Yuzu Kurosaki",
+  "file": "yuzu-kurosaki-bleach-19565c.jpg",
+  "source": "https://en.wikipedia.org/wiki/List_of_Bleach_characters",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/Karakura_Klass.jpg/330px-Karakura_Klass.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
   "id": "zeus-lore-olympus-ee2369",
   "name": "Zeus",
   "file": "zeus-lore-olympus-ee2369.jpg",
   "source": "https://en.wikipedia.org",
   "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Zeus_Otricoli_Pio-Clementino_Inv257.jpg/500px-Zeus_Otricoli_Pio-Clementino_Inv257.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ {
+  "id": "zuko-avatar-the-last-airbender-18ccce",
+  "name": "Zuko",
+  "file": "zuko-avatar-the-last-airbender-18ccce.jpg",
+  "source": "https://en.wikipedia.org/wiki/Zuko",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3e/Prince_Zuko.jpg/330px-Prince_Zuko.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  }
 ]
