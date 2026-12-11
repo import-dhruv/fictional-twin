@@ -1,5 +1,7 @@
 # Fictional Twin 🎭
 
+**Live site:** https://fictional-twin-web.vercel.app · **API:** https://fictional-twin-api.vercel.app · [Deployment notes](docs/DEPLOYMENT.md)
+
 **Your face. Their character. One questionable destiny.**
 
 Upload a selfie → real face analysis → discover your closest fictional lookalike from a large,
