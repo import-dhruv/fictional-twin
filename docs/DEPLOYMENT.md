@@ -42,3 +42,5 @@ vercel deploy --prod --project fictional-twin-web --yes \
 Both Vercel projects are connected to GitHub, so pushes to `main` create new deployments.
 Character catalog changes require refreshing the precomputed matrix locally
 (`python scripts/precompute_index.py`) and committing the updated `.npy`/json files.
+
+Git pushes to main trigger automatic deployments on both Vercel projects.
