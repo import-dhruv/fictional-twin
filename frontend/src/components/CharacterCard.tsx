@@ -15,12 +15,17 @@ export function CharacterCard({ character, index }: { character: AlternativeChar
       transition={{ duration: 0.45, delay: index * 0.1 }}
       className="ft-glass group rounded-3xl p-3 transition-transform hover:-translate-y-1"
     >
-      <div className="aspect-square overflow-hidden rounded-2xl bg-[#1a1240]">
+      <div className="relative aspect-square overflow-hidden rounded-2xl bg-[#1a1240]">
         <CharacterPortrait
           path={character.image_url}
-          alt={`Portrait of ${character.name}`}
+          alt={`${character.name} reference image`}
           className="h-full w-full transition-transform duration-500 group-hover:scale-105"
         />
+        {character.image_kind === "photo" && (
+          <span className="absolute left-2 top-2 rounded-full bg-bubble/85 px-2 py-0.5 text-[8px] font-extrabold uppercase tracking-widest text-ink">
+            Real photo
+          </span>
+        )}
       </div>
       <div className="px-1 pb-1 pt-3">
         <p className="text-[10px] font-extrabold uppercase tracking-widest text-lime-pop/80">

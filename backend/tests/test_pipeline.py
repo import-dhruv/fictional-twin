@@ -71,6 +71,27 @@ def test_entertainment_score_and_labels():
     assert label_for_score(72) == "Villain Origin Story."
 
 
+def test_real_face_matching(catalog):
+    """If a real-face index exists, an image of a character must match itself."""
+    engine.initialize()
+    if engine.face_index is None or not engine.face_ids:
+        pytest.skip("No real-face index built yet")
+    from app.engines.face import face_engine
+
+    data_dir = settings.seed_path.parent
+    character_id = sorted(engine.face_ids)[0]
+    record = next(
+        (r for r in __import__("json").loads((data_dir / "photo_index.json").read_text()) if r["id"] == character_id),
+        None,
+    )
+    if record is None or face_engine.embed(Image.open(data_dir / "character_images" / record["file"])) is None:
+        pytest.skip("Stored face image is no longer available")
+    embedding = face_engine.embed(Image.open(data_dir / "character_images" / record["file"]))
+    hits = engine.search_faces(embedding, k=4)
+    assert hits
+    assert any(hit.character.id == character_id for hit in hits)
+
+
 def test_api_end_to_end(catalog):
     """Upload an image -> poll a real job -> receive a grounded result."""
     engine.initialize()

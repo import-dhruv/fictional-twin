@@ -26,6 +26,7 @@ from app.engines.appearance import (
     detect_face,
     extract_appearance,
 )
+from app.engines.face import face_engine
 from app.engines.matching import engine
 
 STAGES = {
@@ -152,9 +153,12 @@ class JobManager:
             self._advance(job, 34)
 
             appearance = await asyncio.to_thread(extract_appearance, face)
+
+            # Real face embedding (YuNet + SFace) from the original image.
+            embedding = await asyncio.to_thread(face_engine.embed, image)
             self._advance(job, 56)
 
-            result = await asyncio.to_thread(engine.build_result, appearance, job.id)
+            result = await asyncio.to_thread(engine.build_result, appearance, job.id, embedding)
             self._advance(job, 78)
 
             # A visible beat so the animation reflects the real pipeline.

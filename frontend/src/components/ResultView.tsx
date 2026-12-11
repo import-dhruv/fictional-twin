@@ -138,6 +138,13 @@ export function ResultView({ result, selfiePreviewUrl, onReset, onToast }: Resul
               <span className="absolute left-6 top-6 rounded-full bg-ink/80 px-3 py-1 text-[10px] font-extrabold uppercase tracking-widest text-lime-pop backdrop-blur">
                 #{1} match
               </span>
+              <span
+                className={`absolute bottom-6 left-6 rounded-full px-3 py-1 text-[10px] font-extrabold uppercase tracking-widest backdrop-blur ${
+                  match.image_kind === "photo" ? "bg-bubble/85 text-ink" : "bg-white/15 text-white/80"
+                }`}
+              >
+                {match.image_kind === "photo" ? "Real character photo" : "Stylized portrait"}
+              </span>
               <span className="absolute bottom-6 right-6 text-2xl" aria-hidden="true">
                 ✨
               </span>
@@ -220,25 +227,40 @@ export function ResultView({ result, selfiePreviewUrl, onReset, onToast }: Resul
                 <WandSparkles className="h-5 w-5 text-grape" aria-hidden="true" />
                 VISIBLE SIMILARITIES
               </h3>
-              <div className="mt-4 flex items-center gap-3">
-                {selfiePreviewUrl && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={selfiePreviewUrl}
-                    alt="Your selfie"
-                    className="h-12 w-12 rounded-xl border border-white/20 object-cover"
-                  />
-                )}
-                <span className="text-lg text-lime-pop" aria-hidden="true">
+              <div className="mt-5 grid grid-cols-[1fr_auto_1fr] items-end gap-2 sm:gap-4">
+                <div className="min-w-0">
+                  <div className="aspect-square overflow-hidden rounded-2xl border border-white/15 bg-[#1a1240]">
+                    {selfiePreviewUrl && (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={selfiePreviewUrl} alt="Your selfie" className="h-full w-full object-cover" />
+                    )}
+                  </div>
+                  <p className="mt-2 text-center text-[10px] font-extrabold uppercase tracking-widest text-white/60">
+                    You
+                  </p>
+                </div>
+                <span className="pb-6 text-2xl text-lime-pop sm:text-3xl" aria-hidden="true">
                   ↔
                 </span>
-                <CharacterPortrait
-                  path={match.image_url}
-                  alt={`Portrait of ${match.name}`}
-                  className="h-12 w-12 rounded-xl border border-white/20"
-                />
-                <span className="ml-auto rounded-full bg-white/10 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-white/60">
-                  {match.comparison.length} clues
+                <div className="min-w-0">
+                  <div className="aspect-square overflow-hidden rounded-2xl border border-lime-pop/30 bg-[#1a1240]">
+                    <CharacterPortrait
+                      path={match.image_url}
+                      alt={`${match.name} reference image`}
+                      className="h-full w-full"
+                    />
+                  </div>
+                  <p className="mt-2 truncate text-center text-[10px] font-extrabold uppercase tracking-widest text-lime-pop/80">
+                    {match.name}
+                  </p>
+                </div>
+              </div>
+              <div className="mt-4 flex items-center justify-between gap-2">
+                <span className="rounded-full bg-white/10 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-white/60">
+                  {match.comparison.length} visible clues
+                </span>
+                <span className="text-[10px] font-bold uppercase tracking-widest text-bubble/80">
+                  {match.image_kind === "photo" ? "Actual character image" : "Generated reference"}
                 </span>
               </div>
               <ul className="mt-5 space-y-2.5">

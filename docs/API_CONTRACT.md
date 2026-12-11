@@ -81,6 +81,8 @@ On `failed`, show a friendly retry state. Never fabricate results client-side.
     "category_label": "Book",
     "franchise": "Wizarding World",
     "image_url": "/api/characters/char_id/image",
+    "image_kind": "photo",
+    "match_basis": "face",
     "similarity": 94,
     "explanation": "Bro, your face just submitted an application to Hogwarts...",
     "label": "The Main Character.",
@@ -90,7 +92,7 @@ On `failed`, show a friendly retry state. Never fabricate results client-side.
   },
   "alternatives": [
     { "id": "...", "name": "...", "universe": "...", "category_label": "Anime",
-      "image_url": "...", "similarity": 88 }
+      "image_url": "...", "image_kind": "photo", "match_basis": "face", "similarity": 88 }
   ],
   "observed_traits": ["dark hair", "light skin", "short hair", "glasses"],
   "disclaimer": "Similarity is an entertainment score based on visible appearance — not a scientific measurement or an assessment of identity."

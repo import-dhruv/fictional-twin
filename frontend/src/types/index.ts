@@ -28,7 +28,11 @@ export interface Character {
   franchise: string;
   tags: string[];
   image_url: string;
+  image_kind?: ImageKind;
+  source_page?: string | null;
 }
+
+export type ImageKind = "photo" | "illustration";
 
 export interface Match {
   id: string;
@@ -38,6 +42,8 @@ export interface Match {
   category_label: string;
   franchise: string;
   image_url: string;
+  image_kind?: ImageKind;
+  match_basis?: "face" | "appearance";
   similarity: number;
   explanation: string;
   label: string;
@@ -52,6 +58,8 @@ export interface AlternativeCharacter {
   universe: string;
   category_label: string;
   image_url: string;
+  image_kind?: ImageKind;
+  match_basis?: "face" | "appearance";
   similarity: number;
 }
 

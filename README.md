@@ -12,18 +12,22 @@ cartoons, web series and more.
 
 ## What this actually does (no hand-waving)
 
-1. **Face detection** — OpenCV Haar cascades find the visible face and align a consistent crop.
+1. **Face detection** — OpenCV YuNet (CNN) finds the exact face; Haar cascades are the fallback.
    If no face is found, you get an honest error, never a made-up result.
-2. **Appearance embedding** — a deterministic feature extractor measures directly visible
-   characteristics from the aligned face: skin and hair colour distribution, hair coverage and
-   length, brow/eye/mouth region statistics, accessory cues, and face-proportion ratios. A
-   standardized 44-dimensional vector is produced.
-3. **Reference index** — every character has an **original, procedurally generated stylized
-   portrait** rendered from its metadata (hair, skin, accessories, archetype). These are
-   deliberately generated illustrations — not scraped copyrighted stills or photographs. The
-   *same* embedder vectorizes each reference portrait.
-4. **Similarity search** — normalized cosine similarity over the reference matrix (numpy) finds
-   the top matches. A pgvector-backed store is available for managed deployments.
+2. **Face recognition** — SFace produces a 128-dimensional identity embedding of your face.
+   This is compared directly against SFace embeddings of **actual character images**, so the
+   result is a real face-to-face match, and the character photo is shown next to your selfie.
+3. **Appearance embedding** — for animated/illustrated characters without a usable face photo,
+   a deterministic feature extractor measures visible characteristics (hair/skin colour, hair
+   coverage, brow/eye/mouth statistics, face proportions) and compares them against original
+   stylized reference portraits generated from character metadata.
+4. **Similarity search** — normalized cosine similarity over two indexes (real faces and
+   appearance vectors). Face matches are preferred; appearance matches fill remaining slots.
+   A pgvector-backed store is available for managed deployments.
+5. **Character images** — real stills are fetched from Wikipedia article lead images and cached
+   locally; source pages are recorded in `photo_index.json` for attribution. Many are non-free
+   but publicly accessible editorial images used here for a non-commercial demo — review
+   licences before commercial use. Characters without a real image use generated illustrations.
 5. **Result generation** — the top match plus three alternatives, an entertainment score, a
    grounded funny explanation, visible-similarity comparisons, badges and a result card.
 

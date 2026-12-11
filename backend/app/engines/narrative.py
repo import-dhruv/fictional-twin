@@ -220,8 +220,10 @@ def result_payload(
     gap: float,
     appearance: AppearanceResult,
     embedder_name: str,
+    score: int | None = None,
 ) -> dict[str, Any]:
-    score = entertainment_score(cosine, rank)
+    if score is None:
+        score = entertainment_score(cosine, rank)
     return {
         "id": result_id,
         "created_at": created_at,

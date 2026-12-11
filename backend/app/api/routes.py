@@ -69,6 +69,7 @@ def list_characters(limit: int = 8) -> dict[str, object]:
                 "universe": found.universe,
                 "category_label": found.category_label,
                 "image_url": f"/api/characters/{found.id}/image",
+                "image_kind": engine.image_kind(found.id),
             }
             for found in engine.catalog.sample(limit)
         ]
@@ -91,6 +92,8 @@ def character(character_id: str) -> dict[str, object]:
         "franchise": found.franchise,
         "tags": found.display_tags,
         "image_url": f"/api/characters/{found.id}/image",
+        "image_kind": engine.image_kind(found.id),
+        "source_page": engine.photo_sources.get(found.id),
     }
 
 
@@ -101,14 +104,18 @@ def character_image(character_id: str) -> Response:
     found = engine.catalog.get(character_id)
     if found is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Character not found.")
+
+    headers = {"Cache-Control": "public, max-age=86400", "Access-Control-Allow-Origin": "*"}
+    photo_name = engine.photo_files.get(found.id)
+    if photo_name:
+        photo_path = settings.seed_path.parent / "character_images" / photo_name
+        if photo_path.exists():
+            return Response(content=photo_path.read_bytes(), media_type="image/jpeg", headers=headers)
+
     image = render_portrait(found)
     buffer = io.BytesIO()
     image.save(buffer, format="PNG", optimize=True)
-    return Response(
-        content=buffer.getvalue(),
-        media_type="image/png",
-        headers={"Cache-Control": "public, max-age=86400", "Access-Control-Allow-Origin": "*"},
-    )
+    return Response(content=buffer.getvalue(), media_type="image/png", headers=headers)
 
 
 @router.post("/analyze", status_code=status.HTTP_202_ACCEPTED)
